@@ -1,0 +1,18 @@
+print(f"Yesterday was (noun1).")
+print(f"I went to (noun2) to attend my (noun3).")
+print(f"I (verb1) my (noun3).The Sir Awais gave us a (adjective) (noun3).")
+print(f"(noun2) is looking (adjectiv1).then we cameback after saying esha prayer.\n")
+print("__________________________________________________________________________\n")
+
+noun1 =input("enter the noun1: ")
+noun2 =input("enter the noun2: ")
+noun3 =input("enter the noun3: ")
+verb1 =input("enter the verb of 2nd form: ")
+adjective = input("enter any adjective to complete sentence: ")
+adjective1 =input("enter any 2nd adjective to complete sentence: ")
+
+print("_________Enjoy the Midlib and enhance your crativity:__________\n")
+print(f"Yesterday was {noun1}.")
+print(f"I went to {noun2} to attend my {noun3}.")
+print(f"I {verb1} my {noun3}.The Sir Awais gave us a {adjective} {noun3}.")
+print(f"{noun2} is looking {adjective1}.then we cameback after saying esha prayer.")
